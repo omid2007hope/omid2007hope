@@ -17,7 +17,7 @@
 
 ```mermaid
 mindmap
-  root((Omid Teimory<br/>Software Engineer))
+  root((Omid Teimory<br/>))
     MOP_Simulator["MOP Simulator V2.8 (C++ & UE5)"]
       Physics["Physics & Core Engine"]
         a1["Custom 2DOF Runge-Kutta 4th Order (RK4) solver"]
