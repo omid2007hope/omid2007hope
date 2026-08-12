@@ -12,13 +12,12 @@
 <div align="center">
 # Comprehensive Engineering Assessment: Omid Teimory
 
-**Age:** 19
 **Role:** Systems Engineer / Full-Stack Developer
 **Total Codebase Analyzed:** 3 Projects, 449 Files, 81,593 Lines of Code
 
 ```mermaid
 mindmap
-  root((Omid Teimory<br/>19yo Software Engineer))
+  root((Omid Teimory<br/>Software Engineer))
     MOP_Simulator["MOP Simulator V2.8 (C++ & UE5)"]
       Physics["Physics & Core Engine"]
         a1["Custom 2DOF Runge-Kutta 4th Order (RK4) solver"]
