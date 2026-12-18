@@ -1,12 +1,3 @@
-<div align="center">
-
-# Omid Teimory
-
-**Full-Stack & Systems Developer**  
-Austria • 19  
-[Portfolio](https://www.omidteimory.com) • [GitHub](https://github.com/omid2007hope) • [LinkedIn](https://www.linkedin.com/in/omidteimory) • [X](https://x.com/Omid2007hope) • [ORCID](https://orcid.org/0009-0006-2568-5853)
-
----
 
 ## 📊 Development Activity
 
