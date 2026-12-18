@@ -6,16 +6,6 @@
 Austria • 19  
 [Portfolio](https://www.omidteimory.com) • [GitHub](https://github.com/omid2007hope) • [LinkedIn](https://www.linkedin.com/in/omidteimory) • [X](https://x.com/Omid2007hope) • [ORCID](https://orcid.org/0009-0006-2568-5853)
 
-<br/>
-
-| Assessed Scope | Files | Hand-Written Code | Scope Exclusions |
-| :---: | :---: | :---: | :--- |
-| **3 Core Projects** | **449** | **81,593 LOC** | Excludes all dependencies (`node_modules`, third-party packages) & Markdown documentation |
-
-</div>
-
-> Production full-stack platforms (`Next.js 16`, `React 19`, `Node.js`, `MongoDB`) engineered alongside zero-framework `C++23`, bare-metal `NVIDIA CUDA 13.3` (`sm_89`), and real-time `3D WebGL` systems.
-
 ---
 
 ## 📊 Development Activity
